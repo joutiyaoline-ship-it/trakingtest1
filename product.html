@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-TTKBQCVD');</script>
+  <!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Headphones - ProTracking Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="tracking.js"></script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TTKBQCVD"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <header>
+    <a href="index.html" class="logo">ProTracking</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="product.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="product-card">
+      <h1>Premium Headphones</h1>
+      <p>High-quality sound with noise cancellation. Perfect for developers and marketers.</p>
+      <div class="price">$299.00</div>
+      <!-- Add to Cart action -->
+      <button id="addToCartBtn" class="btn">Add to Cart</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ProTracking Demo.</p>
+  </footer>
+
+  <script>
+    // Mock Product Data
+    const productData = {
+      id: 'SKU_98765',
+      name: 'Premium Headphones',
+      price: 299.00,
+      category: 'Electronics',
+      quantity: 1
+    };
+
+    // TRACKING EVENT: Trigger view_item when the Product page loads
+    trackViewItem(productData);
+
+    // EVENT LISTENER: Add to cart button click
+    document.getElementById('addToCartBtn').addEventListener('click', function() {
+      // TRACKING EVENT: Trigger add_to_cart when user clicks the button
+      trackAddToCart(productData);
+      
+      // Simulate adding to cart and redirecting to cart page
+      alert('Product added to cart!');
+      window.location.href = 'cart.html';
+    });
+  </script>
+</body>
+</html>

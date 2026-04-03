@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-TTKBQCVD');</script>
+  <!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - ProTracking Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="tracking.js"></script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TTKBQCVD"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <header>
+    <a href="index.html" class="logo">ProTracking</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="product.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact Us</h1>
+    <p>Have questions? Drop us a mock message.</p>
+
+    <div style="max-width: 500px; margin-top: 2rem;">
+      <div class="form-group">
+        <label>Name</label>
+        <input type="text" id="contactName" placeholder="Your Name">
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="contactEmail" placeholder="your@email.com">
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea rows="4" placeholder="How can we help?"></textarea>
+      </div>
+      <button id="submitLeadBtn" class="btn">Send Message</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ProTracking Demo.</p>
+  </footer>
+
+  <script>
+    // Trigger page_view for Contact page
+    trackPageView({
+      page_type: 'contact',
+      page_title: 'Contact Us'
+    });
+
+    document.getElementById('submitLeadBtn').addEventListener('click', function() {
+      // Mock Form Data
+      const formData = {
+        form_name: 'Contact Page Lead Form'
+      };
+
+      // TRACKING EVENT: Trigger generate_lead on button click
+      trackGenerateLead(formData);
+
+      alert('Message sent! Lead event triggered.');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-TTKBQCVD');</script>
+  <!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - ProTracking Demo</title>
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- tracking.js: Where our dataLayer functions live -->
+  <script src="tracking.js"></script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TTKBQCVD"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <header>
+    <a href="index.html" class="logo">ProTracking</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="product.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Welcome to ProTracking Demo</h1>
+      <p>A clean, minimal playground for testing Google Tag Manager setups.</p>
+      <br>
+      <a href="product.html" class="btn">Shop Now</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ProTracking Demo. Built for Learning.</p>
+  </footer>
+
+  <script>
+    // TRACKING EVENT: Trigger page_view when the Home page loads
+    // We call the function defined in tracking.js
+    trackPageView({
+      page_type: 'home',
+      page_title: 'Home Page'
+    });
+  </script>
+</body>
+</html>

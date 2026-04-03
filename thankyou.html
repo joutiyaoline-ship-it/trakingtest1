@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-TTKBQCVD');</script>
+  <!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You - ProTracking Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="tracking.js"></script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TTKBQCVD"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <header>
+    <a href="index.html" class="logo">ProTracking</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="product.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main style="text-align: center; padding: 4rem 0;">
+    <h1 style="color: #10b981; font-size: 3rem; margin-bottom: 1rem;">Order Confirmed!</h1>
+    <p style="font-size: 1.25rem;">Thank you for your purchase. Your mock order has been placed.</p>
+    <p>Order ID: <strong>#ORD-123456</strong></p>
+    <br>
+    <a href="index.html" class="btn">Return to Home</a>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ProTracking Demo.</p>
+  </footer>
+
+  <script>
+    // Mock Order Data
+    const orderData = {
+      id: 'ORD-123456',
+      total: 299.00,
+      items: [
+        {
+          id: 'SKU_98765',
+          name: 'Premium Headphones',
+          price: 299.00,
+          quantity: 1,
+          category: 'Electronics'
+        }
+      ]
+    };
+
+    // TRACKING EVENT: Trigger purchase ON PAGE LOAD
+    trackPurchase(orderData);
+  </script>
+</body>
+</html>
